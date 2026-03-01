@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="WhoIsNotGap.ResultPage"
+             Title="ResultPage"
+             Shell.NavBarIsVisible="False"
+             Shell.TabBarIsVisible="False">
+
+    <Grid BackgroundColor="White" x:Name="RootGrid" SizeChanged="OnRootGridSizeChanged">
+        <Grid.GestureRecognizers>
+            <TapGestureRecognizer Tapped="OnContentTapped" />
+        </Grid.GestureRecognizers>
+
+         <Label x:Name="ResultLabel"
+             VerticalOptions="Fill"
+             HorizontalOptions="Fill"
+               FontSize="20"
+               FontAttributes="Bold"
+               TextColor="Black"
+             VerticalTextAlignment="Center"
+               HorizontalTextAlignment="Center"
+               LineBreakMode="WordWrap" />
+    </Grid>
+
+</ContentPage>
